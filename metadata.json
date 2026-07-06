@@ -1,0 +1,6 @@
+{
+  "name": "게임 BGM 영향력 탐구 보고서",
+  "description": "게임 BGM이 플레이어에게 미치는 영향에 대한 고등학교 주제 탐구 보고서 및 프레젠테이션 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
